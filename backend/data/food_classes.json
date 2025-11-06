@@ -1,0 +1,34 @@
+{
+  "classes": [
+    {
+      "id": 0,
+      "name": "Butter Paneer",
+      "category": "Indian",
+      "description": "Rich and creamy paneer curry"
+    },
+    {
+      "id": 1,
+      "name": "Pizza",
+      "category": "Italian",
+      "description": "Classic Italian flatbread"
+    },
+    {
+      "id": 2,
+      "name": "Biryani",
+      "category": "Indian",
+      "description": "Aromatic rice dish with spices"
+    },
+    {
+      "id": 3,
+      "name": "Burger",
+      "category": "Fast Food",
+      "description": "American sandwich with patty"
+    },
+    {
+      "id": 4,
+      "name": "Pasta",
+      "category": "Italian",
+      "description": "Italian noodle dish"
+    }
+  ]
+}

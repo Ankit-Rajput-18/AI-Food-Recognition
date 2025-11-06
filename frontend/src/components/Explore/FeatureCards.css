@@ -1,0 +1,131 @@
+.features-section {
+  padding: 3rem 0;
+}
+
+[data-theme="light"] .features-section {
+  background: white;
+}
+
+[data-theme="dark"] .features-section {
+  background: #0F172A;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+[data-theme="light"] .section-title {
+  color: #1E293B;
+}
+
+[data-theme="dark"] .section-title {
+  color: #F1F5F9;
+}
+
+.section-subtitle {
+  font-size: 1.1rem;
+}
+
+[data-theme="light"] .section-subtitle {
+  color: #64748B;
+}
+
+[data-theme="dark"] .section-subtitle {
+  color: #94A3B8;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.feature-card {
+  padding: 2rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  border: 1px solid;
+  text-align: center;
+}
+
+[data-theme="light"] .feature-card {
+  background: #F8FAFC;
+  border-color: #E5E7EB;
+}
+
+[data-theme="light"] .feature-card:hover {
+  background: white;
+  border-color: #FF6B35;
+  box-shadow: 0 8px 24px rgba(255, 107, 53, 0.15);
+  transform: translateY(-5px);
+}
+
+[data-theme="dark"] .feature-card {
+  background: #1E293B;
+  border-color: #334155;
+}
+
+[data-theme="dark"] .feature-card:hover {
+  background: #334155;
+  border-color: #FF8C61;
+  box-shadow: 0 8px 24px rgba(255, 140, 97, 0.2);
+  transform: translateY(-5px);
+}
+
+.feature-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 1.5rem;
+  background: linear-gradient(135deg, #FF6B35, #FFD23F);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: white;
+}
+
+.feature-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.8rem;
+}
+
+[data-theme="light"] .feature-title {
+  color: #1E293B;
+}
+
+[data-theme="dark"] .feature-title {
+  color: #F1F5F9;
+}
+
+.feature-description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+[data-theme="light"] .feature-description {
+  color: #64748B;
+}
+
+[data-theme="dark"] .feature-description {
+  color: #94A3B8;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}

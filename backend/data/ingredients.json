@@ -1,0 +1,14 @@
+{
+  "ingredients": [
+    {"id": 1, "name": "Paneer", "category": "Dairy"},
+    {"id": 2, "name": "Butter", "category": "Dairy"},
+    {"id": 3, "name": "Tomato", "category": "Vegetable"},
+    {"id": 4, "name": "Onion", "category": "Vegetable"},
+    {"id": 5, "name": "Chicken", "category": "Meat"},
+    {"id": 6, "name": "Rice", "category": "Grain"},
+    {"id": 7, "name": "Yogurt", "category": "Dairy"},
+    {"id": 8, "name": "Cream", "category": "Dairy"},
+    {"id": 9, "name": "Ginger", "category": "Spice"},
+    {"id": 10, "name": "Garlic", "category": "Spice"}
+  ]
+}

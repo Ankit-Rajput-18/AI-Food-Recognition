@@ -1,0 +1,574 @@
+[
+  {
+    "id": 1,
+    "name": "Butter Chicken",
+    "category": "Non-Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?w=500",
+    "time": "45 mins",
+    "difficulty": "Medium",
+    "rating": 4.8,
+    "servings": 4,
+    "description": "Creamy and rich chicken curry with aromatic spices",
+    "ingredients": [
+      "500g boneless chicken",
+      "2 cups tomato puree",
+      "1 cup cream",
+      "2 tbsp butter",
+      "1 tbsp ginger-garlic paste",
+      "1 tsp garam masala",
+      "1 tsp red chili powder",
+      "1 tsp kasuri methi",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt, spices for 30 minutes",
+      "Heat butter in a pan, add ginger-garlic paste",
+      "Add tomato puree and cook for 10 minutes",
+      "Add marinated chicken and cook covered",
+      "Add cream and kasuri methi, simmer for 5 minutes",
+      "Garnish with cream and serve hot"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Paneer Tikka Masala",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=500",
+    "time": "30 mins",
+    "difficulty": "Easy",
+    "rating": 4.7,
+    "servings": 4,
+    "description": "Grilled paneer in rich tomato-based gravy",
+    "ingredients": [
+      "400g paneer cubes",
+      "2 cups tomato puree",
+      "1 cup yogurt",
+      "1 capsicum diced",
+      "1 onion diced",
+      "2 tbsp tikka masala",
+      "1 tbsp cream",
+      "Salt to taste"
+    ],
+    "steps": [
+      "Marinate paneer with yogurt and tikka masala",
+      "Grill or pan-fry marinated paneer until golden",
+      "Prepare gravy with tomato puree and spices",
+      "Add grilled paneer and vegetables to gravy",
+      "Simmer for 10 minutes",
+      "Garnish with cream and coriander"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Hyderabadi Biryani",
+    "category": "Non-Veg",
+    "cuisine": "South Indian",
+    "image": "https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?w=500",
+    "time": "90 mins",
+    "difficulty": "Hard",
+    "rating": 4.9,
+    "servings": 6,
+    "description": "Aromatic rice layered with spiced chicken",
+    "ingredients": [
+      "500g basmati rice",
+      "750g chicken",
+      "2 cups yogurt",
+      "4 onions sliced",
+      "2 tbsp biryani masala",
+      "Saffron strands",
+      "Mint and coriander",
+      "Ghee for cooking"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt and spices for 2 hours",
+      "Cook rice 70% done with whole spices",
+      "Fry onions until golden brown",
+      "Layer rice and chicken alternately",
+      "Add fried onions, saffron milk on top",
+      "Cook on dum (low heat) for 30 minutes",
+      "Serve hot with raita"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Masala Dosa",
+    "category": "Veg",
+    "cuisine": "South Indian",
+    "image": "https://images.unsplash.com/photo-1630383249896-424e482df921?w=500",
+    "time": "40 mins",
+    "difficulty": "Medium",
+    "rating": 4.6,
+    "servings": 4,
+    "description": "Crispy rice crepe with spiced potato filling",
+    "ingredients": [
+      "2 cups dosa batter",
+      "4 potatoes boiled",
+      "1 onion chopped",
+      "1 tsp mustard seeds",
+      "1 tsp turmeric",
+      "Curry leaves",
+      "Green chilies",
+      "Oil for cooking"
+    ],
+    "steps": [
+      "Heat oil, add mustard seeds and curry leaves",
+      "Add onions and green chilies, sauté",
+      "Add mashed potatoes, turmeric, salt",
+      "Heat dosa tawa, spread batter thin",
+      "Cook until crispy and golden",
+      "Place potato filling, fold dosa",
+      "Serve with chutney and sambar"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Chole Bhature",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1626132647523-66f5bf380027?w=500",
+    "time": "60 mins",
+    "difficulty": "Medium",
+    "rating": 4.7,
+    "servings": 4,
+    "description": "Spicy chickpea curry with fried bread",
+    "ingredients": [
+      "2 cups chickpeas soaked",
+      "2 tomatoes pureed",
+      "1 onion chopped",
+      "2 cups maida flour",
+      "1 tsp baking powder",
+      "Chole masala",
+      "Yogurt",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Pressure cook chickpeas until soft",
+      "Prepare chole gravy with onion, tomatoes, spices",
+      "Add cooked chickpeas to gravy",
+      "Make bhature dough with maida, yogurt",
+      "Roll and deep fry bhature",
+      "Serve hot chole with bhature"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Tandoori Chicken",
+    "category": "Non-Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?w=500",
+    "time": "120 mins",
+    "difficulty": "Medium",
+    "rating": 4.8,
+    "servings": 4,
+    "description": "Yogurt-marinated chicken roasted to perfection",
+    "ingredients": [
+      "1kg chicken",
+      "2 cups yogurt",
+      "2 tbsp tandoori masala",
+      "Lemon juice",
+      "Ginger-garlic paste",
+      "Red chili powder",
+      "Oil"
+    ],
+    "steps": [
+      "Make deep cuts in chicken",
+      "Mix yogurt with all spices",
+      "Marinate chicken for 4 hours",
+      "Grill in oven at 200°C for 30 mins",
+      "Baste with butter",
+      "Serve hot with mint chutney"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Palak Paneer",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500",
+    "time": "35 mins",
+    "difficulty": "Easy",
+    "rating": 4.5,
+    "servings": 4,
+    "description": "Cottage cheese in creamy spinach gravy",
+    "ingredients": [
+      "300g paneer",
+      "500g spinach",
+      "1 cup cream",
+      "Ginger-garlic",
+      "Garam masala",
+      "Cumin"
+    ],
+    "steps": [
+      "Blanch spinach and puree",
+      "Fry paneer cubes",
+      "Prepare gravy with spinach puree",
+      "Add paneer and cream",
+      "Simmer and serve"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Dal Makhani",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=500",
+    "time": "90 mins",
+    "difficulty": "Medium",
+    "rating": 4.7,
+    "servings": 4,
+    "description": "Creamy black lentils with butter",
+    "ingredients": [
+      "1 cup black lentils",
+      "1/4 cup kidney beans",
+      "Butter",
+      "Cream",
+      "Tomato puree",
+      "Ginger-garlic"
+    ],
+    "steps": [
+      "Soak lentils overnight",
+      "Pressure cook until soft",
+      "Prepare tomato base",
+      "Add lentils and simmer",
+      "Add butter and cream",
+      "Serve hot"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pav Bhaji",
+    "category": "Veg",
+    "cuisine": "Mumbai Street Food",
+    "image": "https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=500",
+    "time": "40 mins",
+    "difficulty": "Easy",
+    "rating": 4.6,
+    "servings": 4,
+    "description": "Spicy mashed vegetable curry with bread",
+    "ingredients": [
+      "Mixed vegetables",
+      "Pav bhaji masala",
+      "Butter",
+      "Pav bread",
+      "Onion",
+      "Tomatoes"
+    ],
+    "steps": [
+      "Boil and mash vegetables",
+      "Heat butter, add spices",
+      "Add mashed vegetables",
+      "Cook and mash well",
+      "Toast pav with butter",
+      "Serve hot"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Samosa",
+    "category": "Snacks",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1601050690117-d6c5f1b0e1ed?w=500",
+    "time": "50 mins",
+    "difficulty": "Medium",
+    "rating": 4.8,
+    "servings": 6,
+    "description": "Crispy fried pastry with spiced potato filling",
+    "ingredients": [
+      "Maida flour",
+      "Potatoes",
+      "Peas",
+      "Cumin",
+      "Coriander powder",
+      "Garam masala",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Make dough with maida",
+      "Prepare spiced potato filling",
+      "Roll dough into cones",
+      "Fill with potato mixture",
+      "Deep fry until golden",
+      "Serve with chutney"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Rogan Josh",
+    "category": "Non-Veg",
+    "cuisine": "Kashmiri",
+    "image": "https://images.unsplash.com/photo-1603496987351-f84a3ba5ec85?w=500",
+    "time": "75 mins",
+    "difficulty": "Hard",
+    "rating": 4.8,
+    "servings": 4,
+    "description": "Aromatic lamb curry with Kashmiri spices",
+    "ingredients": [
+      "500g lamb",
+      "Yogurt",
+      "Kashmiri chili",
+      "Fennel powder",
+      "Dry ginger",
+      "Cardamom"
+    ],
+    "steps": [
+      "Marinate lamb with yogurt",
+      "Cook with whole spices",
+      "Add yogurt slowly",
+      "Simmer until tender",
+      "Garnish with coriander"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Idli Sambar",
+    "category": "Breakfast",
+    "cuisine": "South Indian",
+    "image": "https://images.unsplash.com/photo-1589301760014-d929f3979dbc?w=500",
+    "time": "45 mins",
+    "difficulty": "Medium",
+    "rating": 4.5,
+    "servings": 4,
+    "description": "Steamed rice cakes with lentil vegetable stew",
+    "ingredients": [
+      "Idli batter",
+      "Toor dal",
+      "Mixed vegetables",
+      "Sambar powder",
+      "Tamarind",
+      "Curry leaves"
+    ],
+    "steps": [
+      "Steam idlis in idli maker",
+      "Cook dal until soft",
+      "Add vegetables and spices",
+      "Add tamarind water",
+      "Temper with mustard",
+      "Serve together"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Gulab Jamun",
+    "category": "Dessert",
+    "cuisine": "Indian Sweet",
+    "image": "https://images.unsplash.com/photo-1589217157232-464b505b197f?w=500",
+    "time": "60 mins",
+    "difficulty": "Medium",
+    "rating": 4.9,
+    "servings": 6,
+    "description": "Soft milk dumplings in rose-flavored syrup",
+    "ingredients": [
+      "Khoya",
+      "Maida",
+      "Milk powder",
+      "Sugar",
+      "Rose water",
+      "Cardamom",
+      "Oil for frying"
+    ],
+    "steps": [
+      "Mix khoya with maida",
+      "Make small balls",
+      "Fry on low heat",
+      "Prepare sugar syrup",
+      "Soak fried balls in syrup",
+      "Serve warm"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Vada Pav",
+    "category": "Snacks",
+    "cuisine": "Mumbai Street Food",
+    "image": "https://images.unsplash.com/photo-1626776876729-bab4eda331b4?w=500",
+    "time": "30 mins",
+    "difficulty": "Easy",
+    "rating": 4.5,
+    "servings": 4,
+    "description": "Spiced potato fritter in bread bun",
+    "ingredients": [
+      "Potatoes",
+      "Besan",
+      "Pav bread",
+      "Green chilies",
+      "Garlic chutney",
+      "Tamarind chutney"
+    ],
+    "steps": [
+      "Make spiced potato balls",
+      "Prepare besan batter",
+      "Dip potato balls in batter",
+      "Deep fry until golden",
+      "Serve in pav with chutneys"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Rajma Chawal",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1585937421612-70e008a09a50?w=500",
+    "time": "60 mins",
+    "difficulty": "Easy",
+    "rating": 4.6,
+    "servings": 4,
+    "description": "Red kidney beans curry with rice",
+    "ingredients": [
+      "2 cups kidney beans",
+      "Onion",
+      "Tomatoes",
+      "Ginger-garlic",
+      "Spices",
+      "Basmati rice"
+    ],
+    "steps": [
+      "Soak beans overnight",
+      "Pressure cook beans",
+      "Prepare onion-tomato gravy",
+      "Add cooked beans",
+      "Simmer for 20 mins",
+      "Serve with rice"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Poha",
+    "category": "Breakfast",
+    "cuisine": "Western Indian",
+    "image": "https://images.unsplash.com/photo-1619887792282-8a1d3b1ca21e?w=500",
+    "time": "15 mins",
+    "difficulty": "Easy",
+    "rating": 4.4,
+    "servings": 2,
+    "description": "Flattened rice with peanuts and spices",
+    "ingredients": [
+      "2 cups poha",
+      "Peanuts",
+      "Onion",
+      "Green chilies",
+      "Turmeric",
+      "Mustard seeds",
+      "Curry leaves"
+    ],
+    "steps": [
+      "Wash and drain poha",
+      "Temper mustard seeds",
+      "Add peanuts and onions",
+      "Add poha and spices",
+      "Mix well",
+      "Garnish with coriander"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Aloo Gobi",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1585937421612-70e008a09a50?w=500",
+    "time": "30 mins",
+    "difficulty": "Easy",
+    "rating": 4.4,
+    "servings": 4,
+    "description": "Potato and cauliflower dry curry",
+    "ingredients": [
+      "3 potatoes",
+      "1 cauliflower",
+      "Turmeric",
+      "Cumin",
+      "Garam masala",
+      "Ginger"
+    ],
+    "steps": [
+      "Cut vegetables into pieces",
+      "Heat oil with cumin seeds",
+      "Add vegetables and spices",
+      "Cook covered on low heat",
+      "Garnish with coriander"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Chicken Korma",
+    "category": "Non-Veg",
+    "cuisine": "Mughlai",
+    "image": "https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500",
+    "time": "55 mins",
+    "difficulty": "Medium",
+    "rating": 4.7,
+    "servings": 4,
+    "description": "Rich and creamy chicken in nut-based gravy",
+    "ingredients": [
+      "500g chicken",
+      "Cashews",
+      "Almonds",
+      "Yogurt",
+      "Cream",
+      "Whole spices",
+      "Saffron"
+    ],
+    "steps": [
+      "Marinate chicken",
+      "Grind nuts to paste",
+      "Cook chicken with spices",
+      "Add nut paste and yogurt",
+      "Simmer until thick",
+      "Garnish with cream"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Malai Kofta",
+    "category": "Veg",
+    "cuisine": "North Indian",
+    "image": "https://images.unsplash.com/photo-1601050690597-df0568f70950?w=500",
+    "time": "50 mins",
+    "difficulty": "Hard",
+    "rating": 4.7,
+    "servings": 4,
+    "description": "Fried cottage cheese balls in creamy gravy",
+    "ingredients": [
+      "Paneer",
+      "Potatoes",
+      "Cashews",
+      "Cream",
+      "Tomato puree",
+      "Spices"
+    ],
+    "steps": [
+      "Make kofta with paneer-potato mix",
+      "Deep fry koftas",
+      "Prepare creamy gravy",
+      "Add koftas before serving",
+      "Garnish with cream"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Fish Curry",
+    "category": "Non-Veg",
+    "cuisine": "Coastal",
+    "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?w=500",
+    "time": "40 mins",
+    "difficulty": "Medium",
+    "rating": 4.6,
+    "servings": 4,
+    "description": "Tangy and spicy fish in coconut curry",
+    "ingredients": [
+      "500g fish",
+      "Coconut milk",
+      "Tamarind",
+      "Curry leaves",
+      "Fish curry spices",
+      "Tomatoes"
+    ],
+    "steps": [
+      "Marinate fish with turmeric",
+      "Prepare coconut gravy",
+      "Add fish pieces carefully",
+      "Cook gently for 15 mins",
+      "Serve with rice"
+    ]
+  }
+]

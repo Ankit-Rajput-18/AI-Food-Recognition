@@ -1,0 +1,38 @@
+.loader-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.loader-content {
+  text-align: center;
+}
+
+.loader-text {
+  margin-top: 1rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+[data-theme="light"] .loader-text {
+  color: #64748B;
+}
+
+[data-theme="dark"] .loader-text {
+  color: #94A3B8;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+.loader-text {
+  animation: pulse 1.5s ease-in-out infinite;
+}

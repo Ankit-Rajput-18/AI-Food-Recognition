@@ -1,0 +1,96 @@
+:root {
+  /* Modern Color Palette */
+  --primary-color: #FF6B35;
+  --primary-dark: #E85D2A;
+  --primary-light: #FF8C61;
+  
+  --secondary-color: #00D9FF;
+  --secondary-dark: #00B8D4;
+  --secondary-light: #4DE3FF;
+  
+  --accent-color: #FFD23F;
+  
+  /* Beautiful Background - Light Theme */
+  --bg-primary: linear-gradient(135deg, #FFF5F0 0%, #FFE8DD 50%, #FFF0E6 100%);
+  --bg-secondary: rgba(255, 255, 255, 0.9);
+  --bg-tertiary: rgba(255, 245, 240, 0.8);
+  --bg-hover: rgba(255, 235, 230, 0.9);
+  --bg-card: rgba(255, 255, 255, 0.95);
+  
+  /* Text Colors */
+  --text-primary: #1E293B;
+  --text-secondary: #475569;
+  --text-tertiary: #94A3B8;
+  --text-inverse: #FFFFFF;
+  
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(255, 107, 53, 0.08);
+  --shadow-md: 0 4px 16px rgba(255, 107, 53, 0.12);
+  --shadow-lg: 0 8px 24px rgba(255, 107, 53, 0.16);
+  --shadow-xl: 0 12px 40px rgba(255, 107, 53, 0.2);
+  
+  --shadow-primary: 0 8px 24px rgba(255, 107, 53, 0.3);
+  
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #FF6B35 0%, #FF8C61 100%);
+  --gradient-secondary: linear-gradient(135deg, #00D9FF 0%, #4DE3FF 100%);
+  --gradient-sunset: linear-gradient(135deg, #FF6B35 0%, #FFD23F 100%);
+  --gradient-bg: linear-gradient(135deg, #FFF5F0 0%, #FFE8DD 50%, #FFF0E6 100%);
+  
+  /* Border Radius */
+  --radius-sm: 10px;
+  --radius-md: 15px;
+  --radius-lg: 20px;
+  --radius-xl: 25px;
+  --radius-2xl: 30px;
+  --radius-full: 9999px;
+  
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 1.5rem;
+  --spacing-lg: 2rem;
+  --spacing-xl: 3rem;
+  --spacing-2xl: 4rem;
+  
+  /* Font Sizes */
+  --font-xs: 0.75rem;
+  --font-sm: 0.875rem;
+  --font-md: 1rem;
+  --font-lg: 1.125rem;
+  --font-xl: 1.5rem;
+  --font-2xl: 2rem;
+  --font-3xl: 3rem;
+  --font-4xl: 4rem;
+  
+  /* Transitions */
+  --transition-fast: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-medium: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 600ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+[data-theme="dark"] {
+  /* Dark Theme Colors */
+  --primary-color: #FF8C61;
+  --secondary-color: #4DE3FF;
+  
+  /* Beautiful Dark Background */
+  --bg-primary: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #1A2332 100%);
+  --bg-secondary: rgba(30, 41, 59, 0.9);
+  --bg-tertiary: rgba(51, 65, 85, 0.8);
+  --bg-hover: rgba(71, 85, 105, 0.9);
+  --bg-card: rgba(30, 41, 59, 0.95);
+  
+  /* Dark Text */
+  --text-primary: #F1F5F9;
+  --text-secondary: #CBD5E1;
+  --text-tertiary: #94A3B8;
+  
+  /* Dark Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 12px 40px rgba(0, 0, 0, 0.6);
+  
+  --gradient-bg: linear-gradient(135deg, #0F172A 0%, #1E293B 50%, #1A2332 100%);
+}

@@ -1,0 +1,101 @@
+.ingredients-list-premium {
+  height: 100%;
+}
+
+.ingredients-items-premium {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.ingredient-item-premium {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+[data-theme="light"] .ingredient-item-premium {
+  background: #f8fafc;
+}
+
+[data-theme="light"] .ingredient-item-premium:hover {
+  background: #fff;
+  border-color: #667eea;
+  transform: translateX(5px);
+}
+
+[data-theme="dark"] .ingredient-item-premium {
+  background: #0f172a;
+}
+
+[data-theme="dark"] .ingredient-item-premium:hover {
+  background: #1e293b;
+  border-color: #667eea;
+  transform: translateX(5px);
+}
+
+.ingredient-item-premium.checked {
+  opacity: 0.6;
+}
+
+.ingredient-item-premium.checked .ingredient-name-premium {
+  text-decoration: line-through;
+}
+
+.ingredient-checkbox {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  border: 2px solid;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 1rem;
+  color: #22c55e;
+}
+
+[data-theme="light"] .ingredient-checkbox {
+  border-color: #e2e8f0;
+}
+
+[data-theme="dark"] .ingredient-checkbox {
+  border-color: #334155;
+}
+
+.ingredient-details {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.ingredient-name-premium {
+  font-weight: 600;
+  font-size: 1.05rem;
+}
+
+.ingredient-quantity-premium {
+  padding: 0.4rem 0.9rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+[data-theme="light"] .ingredient-quantity-premium {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+}
+
+[data-theme="dark"] .ingredient-quantity-premium {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+}

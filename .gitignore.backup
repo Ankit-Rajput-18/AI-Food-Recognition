@@ -1,0 +1,150 @@
+# ============================================
+# Python Virtual Environment
+# ============================================
+venv/
+env/
+ENV/
+.venv/
+backend/venv/
+backend/env/
+.Python
+
+# ============================================
+# Node.js Dependencies
+# ============================================
+node_modules/
+frontend/node_modules/
+
+# ============================================
+# Python Cache & Compiled Files
+# ============================================
+__pycache__/
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# ============================================
+# Environment Files
+# ============================================
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+frontend/.env
+backend/.env
+
+# ============================================
+# Build & Distribution Files
+# ============================================
+build/
+dist/
+frontend/build/
+frontend/dist/
+*.egg-info/
+*.egg
+
+# ============================================
+# IDE & Editor Files
+# ============================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.spyderproject
+.spyproject
+.ropeproject
+
+# ============================================
+# Operating System Files
+# ============================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# ============================================
+# Log Files
+# ============================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log.*
+
+# ============================================
+# Large ML Model Files
+# ============================================
+*.h5
+*.pkl
+*.pth
+*.onnx
+*.pb
+*.weights
+backend/ml_models/*.h5
+backend/ml_models/*.pkl
+ml_models/*.h5
+ml_models/*.pkl
+
+# ============================================
+# Large Datasets & Archives (ROOT LEVEL ONLY)
+# ============================================
+/data/
+# Note: backend/data/ will still be tracked (JSON files)
+
+# Archive files
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================
+# Upload & Temporary Files
+# ============================================
+backend/uploads/*
+!backend/uploads/.gitkeep
+temp/
+tmp/
+*.tmp
+*.bak
+.cache
+
+# ============================================
+# Database Files
+# ============================================
+*.db
+*.sqlite
+*.sqlite3
+
+# ============================================
+# Test Coverage
+# ============================================
+coverage/
+.coverage
+htmlcov/
+.tox/
+.pytest_cache/
+
+# ============================================
+# Package Manager Files
+# ============================================
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ============================================
+# Jupyter Notebook
+# ============================================
+.ipynb_checkpoints
+*.ipynb_checkpoints/
